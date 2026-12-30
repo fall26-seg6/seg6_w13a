@@ -7,3 +7,13 @@ jobs:
     steps:
       - name: Welcome Steps
         run: echo "Welcome to the Very first workflow"
+  job02:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Workflow Details
+        run: |
+          echo "${{github.repository}}"
+          echo "${{github.actor}}"
+          echo "${{github.event}}"
+          echo "${{runner.os}}"
+          echo "${{runner.arch}}"
